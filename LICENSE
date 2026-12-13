@@ -1,0 +1,4 @@
+# Licensing Notice (`seo-demo-shopify`)
+
+1. **Shopify Dawn v16.2.0 Base Theme Files (`theme/`):** Governed strictly by Shopify Inc.'s **Modified MIT License** reproduced verbatim in [`LICENSE.md`](./LICENSE.md) — **permission is granted ONLY for use in a theme integrated with or otherwise interoperable with Shopify software or services.** Do **not** strip `LICENSE.md` or apply a conflicting blanket non-Shopify license.
+2. **Quadvexa-Authored Documentation, Audit Scripts, Synthetic SVGs & Remediations (`scripts/`, `README.md`, `CASE-STUDY.md`, `qv-*` Liquid snippets):** See exact component separation in [`THIRD-PARTY-NOTICES.md`](./THIRD-PARTY-NOTICES.md).

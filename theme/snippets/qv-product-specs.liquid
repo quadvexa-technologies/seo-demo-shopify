@@ -1,0 +1,46 @@
+{%- doc -%}
+  Renders helpful product specification metafields and purchasing FAQ details cleanly on product pages without duplicating Shopify native Product JSON-LD.
+{%- enddoc -%}
+{%- liquid
+  assign board_length = product.metafields.test_data.snowboard_length.value | default: product.metafields.test_data.snowboard_length
+  assign binding_mount = product.metafields.test_data.binding_mount.value | default: product.metafields.test_data.binding_mount
+-%}
+<div class="qv-product-specs">
+  {%- if board_length != blank or binding_mount != blank -%}
+    <div class="qv-specs-card">
+      <h2 class="h4 qv-specs-card__title">Technical Specifications</h2>
+      <dl class="qv-specs-list">
+        {%- if board_length != blank -%}
+          <div class="qv-specs-list__row">
+            <dt>Deck Length</dt>
+            <dd>{{ board_length | escape }}</dd>
+          </div>
+        {%- endif -%}
+        {%- if binding_mount != blank -%}
+          <div class="qv-specs-list__row">
+            <dt>Binding Mount Pattern</dt>
+            <dd>{{ binding_mount | escape }}</dd>
+          </div>
+        {%- endif -%}
+        <div class="qv-specs-list__row">
+          <dt>Fulfillment Availability</dt>
+          <dd>{% if product.available %}In stock (Demo catalog){% else %}Currently out of stock{% endif %}</dd>
+        </div>
+      </dl>
+    </div>
+  {%- endif -%}
+
+  <div class="product__accordion accordion">
+    <details id="Details-qv-sizing-faq">
+      <summary>
+        <div class="summary__title">
+          <h2 class="h4 accordion__title">Sizing, Mounting &amp; Shipping FAQ</h2>
+        </div>
+        {{- 'icon-caret.svg' | inline_asset_content -}}
+      </summary>
+      <div class="accordion__content rte">
+        <p>Match deck length to rider weight and verify insert pattern compatibility using our <a href="/pages/alpine-buying-guide">Alpine Buying Guide &amp; FAQ</a>. For simulated dispatch timelines and test return rules, see <a href="/pages/shipping-and-returns">Shipping, Returns &amp; Warranty</a>.</p>
+      </div>
+    </details>
+  </div>
+</div>

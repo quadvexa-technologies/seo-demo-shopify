@@ -1,0 +1,125 @@
+Handle,Title,Body (HTML),Vendor,Product Category,Type,Tags,Published,Option1 Name,Option1 Value,Option1 Linked To,Option2 Name,Option2 Value,Option2 Linked To,Option3 Name,Option3 Value,Option3 Linked To,Variant SKU,Variant Grams,Variant Inventory Tracker,Variant Inventory Policy,Variant Fulfillment Service,Variant Price,Variant Compare At Price,Variant Requires Shipping,Variant Taxable,Unit Price Total Measure,Unit Price Total Measure Unit,Unit Price Base Measure,Unit Price Base Measure Unit,Variant Barcodes,Image Src,Image Position,Image Alt Text,Gift Card,SEO Title,SEO Description,Snowboard binding mount (product.metafields.test_data.binding_mount),Snowboard length (product.metafields.test_data.snowboard_length),Variant Image,Variant Weight Unit,Variant Tax Code,Cost per item,Included / Canada,Price / Canada,Compare At Price / Canada,Status,Variant Packed Length,Variant Packed Width,Variant Packed Height,Variant Packed Dimension Unit
+gift-card,Gift Card,"<p>Give riders flexibility across boards, temperature-tuned ski wax, and seasonal tuning essentials with the <strong>PeakDrift Alpine Gift Card</strong> (Quadvexa demo catalog).</p><ul>
+<li>Digital delivery code valid toward snowboards, maintenance wax, and alpine accessories.</li>
+<li>Available in $10, $25, $50, and $100 denomination variants displayed in store currency.</li>
+<li>Ideal when sizing stance width, riding style, or binding pattern preferences remain undecided.</li>
+</ul>",Snowboard Vendor,Gift Cards,giftcard,"",true,Denominations,$10,,,,,,,,,0.0,shopify,deny,gift_card,10.00,,false,false,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/gift_card.jpg?v=1796821332,1,Digital PeakDrift Alpine Gift Card artwork featuring a ribbon motif,true,Alpine Gear Gift Card ($10-$100) | PeakDrift Demo,"Flexible digital gift card redeemable for snowboards, ski wax, and winter sports equipment at PeakDrift Alpine Co. Available in four values.",,,,kg,,,,,,active,,,,
+gift-card,,,,,,,,,$25,,,,,,,,,0.0,shopify,deny,gift_card,25.00,,false,false,,,,,"",,,,,,,,,,kg,,,,,,,,,,
+gift-card,,,,,,,,,$50,,,,,,,,,0.0,shopify,deny,gift_card,50.00,,false,false,,,,,"",,,,,,,,,,kg,,,,,,,,,,
+gift-card,,,,,,,,,$100,,,,,,,,,0.0,shopify,deny,gift_card,100.00,,false,false,,,,,"",,,,,,,,,,kg,,,,,,,,,,
+selling-plans-ski-wax,Selling Plans Ski Wax,"<p>Maintain consistent glide speed and base durability across variable packed powder and damp spring snow with <strong>Selling Plans Ski Wax</strong>.</p><ul>
+<li>
+<strong>Golden All-Temp Block:</strong> Balanced hydrocarbon blend for cold and mid-winter resort runs.</li>
+<li>
+<strong>Special Purple Blend:</strong> Formulated for colder sub-zero crystal friction reduction.</li>
+<li>
+<strong>Trial Cube Sample:</strong> Compact travel portion for multi-day alpine weekend maintenance.</li>
+</ul>",Quadvexa Demo Store,,accessories,"Accessory, Sport, Winter",true,Title,Selling Plans Ski Wax,,,,,,,,,56.69904625,shopify,deny,manual,24.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/snowboard_wax.jpg?v=1796821332,1,Bar of golden yellow all-temperature snowboard and ski glide wax,false,All-Temp & Cold Ski Wax Blocks | PeakDrift Alpine Co.,"Shop all-temperature, purple cold-snow, and compact sample snowboard wax bars designed to protect sintered bases and boost resort glide.",,,,oz,,,,,,active,,,,
+selling-plans-ski-wax,,,,,,,,,Special Selling Plans Ski Wax,,,,,,,,,70.8738078125,shopify,deny,manual,49.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/wax-special.jpg?v=1796821332,2,A bar of purple wax,,,,,,,oz,,,,,,,,,,
+selling-plans-ski-wax,,,,,,,,,Sample Selling Plans Ski Wax,,,,,,,,,14.1747615625,shopify,deny,manual,9.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/sample-normal-wax.jpg?v=1796821332,3,a small cube of wax,,,,,,,oz,,,,,,,,,,
+the-3p-fulfilled-snowboard,The 3p Fulfilled Snowboard,"<p>Built for confident high-speed resort carving and powder versatility, <strong>The 3p Fulfilled Snowboard</strong> pairs a stable directional-twin core with low-drag hexagon base graphics.</p><ul>
+<li>
+<strong>Terrain focus:</strong> Groomed all-mountain pistes and side-country stashes.</li>
+<li>
+<strong>Core feel:</strong> Medium-stiff torsion for steady edge hold on firm morning corduroy.</li>
+<li>
+<strong>Demo catalog note:</strong> Demonstrates third-party fulfillment inventory tracking configuration.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,sku-hosted-1,0.0,shopify,deny,manual,2629.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_b9e0da7f-db89-4d41-83f0-7f417b02831d.jpg?v=1796821333,1,Top and base view of The 3p Fulfilled Snowboard with green stacked hexagons,false,The 3p Fulfilled All-Mountain Snowboard | PeakDrift,"Carve firm resort groomers and powder with The 3p Fulfilled Snowboard featuring a directional-twin core, 158 cm deck, and 4x4 mount.",Standard 4x4,158.0cm,,kg,,,,,,active,,,,
+the-archived-snowboard,The Archived Snowboard,"<p><strong>The Archived Snowboard</strong> represents a retired seasonal twin-tip deck preserved in inactive archive history for catalog lifecycle testing.</p><ul>
+<li>Dual-layer geometric cube top sheet with octagonal sintered base profile.</li>
+<li>Retained in draft/archived store administration without live merchandising clutter.</li>
+</ul>",Snowboard Vendor,,snowboard,"Archived, Premium, Snow, Snowboard, Sport, Winter",false,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,629.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_52f8e304-92d9-4a36-82af-50df8fe31c69.jpg?v=1796821331,1,Purple cube top sheet and blue octagon base design on The Archived Snowboard,false,The Archived Snowboard (Retired Model) | PeakDrift,Archived seasonal twin-tip geometric snowboard model reference preserved inside PeakDrift Alpine catalog documentation.,Standard 4x4,156.0cm,,kg,,,,,,archived,,,,
+the-collection-snowboard-hydrogen,The Collection Snowboard: Hydrogen,"<p>Lightweight and playful from park laps to side-hits, <strong>The Collection Snowboard: Hydrogen</strong> blends responsive true-twin geometry with effortless buttering flex.</p><ul>
+<li>
+<strong>Terrain:</strong> Freestyle park features, groomed cruisers, and switch progression.</li>
+<li>
+<strong>Flex profile:</strong> Medium-soft pop tuned for pressing boxes and agile edge transitions.</li>
+<li>
+<strong>Mount compatibility:</strong> Optimistic universal pattern pairing with common bindings.</li>
+</ul>",Hydrogen Vendor,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,600.00,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_0a40b01b-5021-48c1-80d1-aa8ab4876d3d.jpg?v=1796821331,1,Black molecular top sheet and violet Hydrogen H2 base graphic snowboard,false,Hydrogen Freestyle Twin Snowboard | PeakDrift Alpine,Explore The Collection Snowboard Hydrogen — a playful true-twin freestyle deck with medium-soft flex and all-mountain switch agility.,Optimistic,155.0cm,,kg,,,,,,active,,,,
+the-collection-snowboard-liquid,The Collection Snowboard: Liquid,"<p>Flow effortlessly across chop, bowls, and tree runs with <strong>The Collection Snowboard: Liquid</strong>, engineered for damp vibration absorption and predictable turn initiation.</p><ul>
+<li>
+<strong>Terrain:</strong> All-mountain freeride and mixed afternoon resort conditions.</li>
+<li>
+<strong>Edge grip:</strong> Blended sidecut radius stabilizes high-angle heelside carves.</li>
+<li>
+<strong>Pairing:</strong> Compatible with Optimistic and standard 4-bolt binding discs.</li>
+</ul>",Hydrogen Vendor,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,749.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1796821335,1,Midnight alpine lake top sheet and script Liquid bottom graphic snowboard,false,Liquid All-Mountain Freeride Snowboard | PeakDrift,Smooth out rough afternoon snow on The Collection Snowboard Liquid — a damp all-mountain freeride board built for confident carving.,Optimistic,157.0cm,,kg,,,,,,active,,,,
+the-collection-snowboard-oxygen,The Collection Snowboard: Oxygen,"<p><strong>The Collection Snowboard: Oxygen</strong> delivers ultralight ascent responsiveness and precision edge hold for steeper alpine lines and fast fall-line transitions.</p><ul>
+<li>
+<strong>Terrain:</strong> Steep couloirs, backcountry bowls, and aggressive resort carving.</li>
+<li>
+<strong>Construction:</strong> High-energy camber arch enhances snap out of committed turns.</li>
+<li>
+<strong>Base finish:</strong> Stone-ground high-density base optimized for wax absorption.</li>
+</ul>",Hydrogen Vendor,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,1025.00,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_d624f226-0a89-4fe1-b333-0d1548b43c06.jpg?v=1796821333,1,Crimson mountain sunrise top sheet and striped Oxygen base graphic snowboard,false,Oxygen Lightweight Camber Snowboard | PeakDrift,Conquer steep alpine fall lines on The Collection Snowboard Oxygen — lightweight directional camber deck tuned for responsive edge hold.,Optimistic,160.0cm,,kg,,,,,,active,,,,
+the-compare-at-price-snowboard,The Compare at Price Snowboard,"<p>Get pro-level all-mountain float at seasonal clearance value with <strong>The Compare at Price Snowboard</strong>, pairing buoyant early-rise nose rocker with playful tail snap.</p><ul>
+<li>
+<strong>Terrain:</strong> Fresh morning storm days and resort tree glades.</li>
+<li>
+<strong>Clearance value:</strong> Reduced promotional pricing while retaining full warranty construction.</li>
+<li>
+<strong>Sizing:</strong> 156 cm versatile waist suits medium to large boots cleanly.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,785.95,885.95,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/snowboard_sky.jpg?v=1796821331,1,Pixelated alpine cloud top sheet and blue sunset sky base view snowboard,false,Compare at Price All-Mountain Snowboard | PeakDrift,Shop seasonal markdown value on The Compare at Price Snowboard featuring storm-day float nose rocker and responsive all-mountain tail.,Standard 4x4,156.0cm,,kg,,,,,,active,,,,
+the-complete-snowboard,The Complete Snowboard,"<p>Designed as our flagship one-board quiver, <strong>The Complete Snowboard</strong> pairs a balanced hybrid camber-rocker profile with five distinct graphic editions for everyday resort riding.</p><ul>
+<li>
+<strong>Colorway editions:</strong> Ice, Dawn, Powder, Electric, and Sunset variants.</li>
+<li>
+<strong>Length &amp; stance:</strong> 159.0 cm versatile waist with mid-wide stability for carves and landings.</li>
+<li>
+<strong>Terrain rating:</strong> Groomers, side-hits, and fresh 15 cm storm refills.</li>
+</ul>",Snowboard Vendor,,snowboard,"Premium, Snow, Snowboard, Sport, Winter",true,Color,Ice,,,,,,,,,4535.9237,shopify,deny,manual,699.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1796821332,1,Teal geometric circles top sheet and purple gradient base of The Complete Snowboard,false,"The Complete Snowboard (5 Editions, 159cm) | PeakDrift","Explore The Complete Snowboard in five graphic variants (Ice, Dawn, Powder, Electric, Sunset) — a 159 cm all-mountain hybrid deck.",Standard 4x4,159.0cm,,lb,,,,,,active,,,,
+the-complete-snowboard,,,,,,,,,Dawn,,,,,,,,,4535.9237,shopify,deny,manual,699.95,,true,true,,,,,"",,,,,,,,,,lb,,,,,,,,,,
+the-complete-snowboard,,,,,,,,,Powder,,,,,,,,,4535.9237,shopify,deny,manual,699.95,,true,true,,,,,"",,,,,,,,,,lb,,,,,,,,,,
+the-complete-snowboard,,,,,,,,,Electric,,,,,,,,,4535.9237,shopify,deny,manual,699.95,,true,true,,,,,"",,,,,,,,,,lb,,,,,,,,,,
+the-complete-snowboard,,,,,,,,,Sunset,,,,,,,,,4535.9237,shopify,deny,manual,699.95,,true,true,,,,,"",,,,,,,,,,lb,,,,,,,,,,
+the-draft-snowboard,The Draft Snowboard,"<p><strong>The Draft Snowboard</strong> is a pre-release prototype twin deck configured to demonstrate staging and unpublished draft workflows inside Shopify Admin.</p><ul>
+<li>Tri-tone overlapping graphic top sheet with reinforced triaxial fiberglass layup notes.</li>
+<li>Kept in Draft status so unreleased catalog previews stay isolated from organic indexing.</li>
+</ul>",Snowboard Vendor,,snowboard,"",false,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,2629.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_5127218a-8f6c-498f-b489-09242c0fab0a.jpg?v=1796821331,1,Layered hydrogen typography top view and geometric gradient bottom view snowboard,false,The Draft Snowboard Prototype (Staging) | PeakDrift,Pre-release twin snowboard specification kept in Shopify Admin draft workflow for seasonal catalog staging verification.,Universal 4x2,154.0cm,,kg,,,,,,draft,,,,
+the-hidden-snowboard,The Hidden Snowboard,"<p><strong>The Hidden Snowboard</strong> is an unlisted special-edition stealth deck used to verify non-published catalog behavior across navigation and product links.</p><ul>
+<li>Minimal obsidian top finish paired with gradient prism base graphics.</li>
+<li>Engineered for responsive switch edge control in firmer hardpack zones.</li>
+</ul>",Snowboard Vendor,,snowboard,"Premium, Snow, Snowboard, Sport, Winter",false,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,749.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_c8ff0b5d-c712-429a-be00-b29bd55cbc9d.jpg?v=1796821331,1,Matte black cube graphic top view and pastel block base view snowboard,false,The Hidden Snowboard Special Edition | PeakDrift,Unlisted special-edition obsidian snowboard deck showcasing hidden storefront channel visibility controls on Shopify.,Universal 4x2,156.0cm,,kg,,,,,,active,,,,
+the-inventory-not-tracked-snowboard,The Inventory Not Tracked Snowboard,"<p>Built for continuous seasonal availability, <strong>The Inventory Not Tracked Snowboard</strong> delivers dependable medium flex and forgiving catch-free bevels across groomed runs.</p><ul>
+<li>
+<strong>Terrain:</strong> Intermediate cruising, wide blues, and weekend resort trips.</li>
+<li>
+<strong>Shape:</strong> Symmetrical true-twin outline supports confident regular and switch turns.</li>
+<li>
+<strong>Finish:</strong> Radiating purple hexagon topsheet and angular speed base.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,sku-untracked-1,0.0,,deny,manual,949.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/snowboard_purple_hydrogen.jpg?v=1796821331,1,Violet radiating hexagon graphic snowboard top and angular grid base view,false,Purple Hexagon True-Twin Snowboard | PeakDrift Alpine,"Forgiving intermediate all-mountain true-twin snowboard featuring catch-free bevels, radiant purple hexagon topsheet, and fast base.",Standard 4x4,156.0cm,,kg,,,,,,active,,,,
+the-minimal-snowboard,The Minimal Snowboard,"<p>Clean, distraction-free alpine engineering defines <strong>The Minimal Snowboard</strong>, tuned for riders seeking neutral flex, light swing weight, and understated styling.</p><ul>
+<li>Poplar-paulownia lightweight wood core reduces lift-chair fatigue.</li>
+<li>Maintained off-storefront in demonstration visibility tests.</li>
+</ul>",Quadvexa Demo Store,,"","",false,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,885.95,,true,true,,,,,"",,,,false,Minimal Lightweight All-Mountain Snowboard | PeakDrift,Understated poplar-core Minimal Snowboard crafted for neutral all-mountain flex and low swing weight across groomed resort terrain.,Universal 4x2,155.0cm,,kg,,,,,,active,,,,
+the-multi-location-snowboard,The Multi-location Snowboard,"<p>Stocked across distributed fulfillment depots, <strong>The Multi-location Snowboard</strong> offers lively camber pop and rugged extruded base protection for busy peak-season weekends.</p><ul>
+<li>
+<strong>Terrain:</strong> Variable resort trails, early-season snowpack, and park jumps.</li>
+<li>
+<strong>Graphic design:</strong> Teal pixel-art motif with easy-repair extruded base material.</li>
+<li>
+<strong>Length:</strong> 157 cm nimble deck tuned for quick edge-to-edge agility.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"Premium, Snow, Snowboard, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,729.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_0a4e9096-021a-4c1e-8750-24b233166a12.jpg?v=1796821333,1,Teal pixel character graphic top sheet and patterned base snowboard,false,Multi-Location All-Resort Snowboard | PeakDrift Alpine,"Durable teal pixel-art resort snowboard with lively pop and low-maintenance extruded base, built for peak-season versatility.",Standard 4x4,157.0cm,,kg,,,,,,active,,,,
+the-multi-managed-snowboard,The Multi-managed Snowboard,"<p>Engineered for crisp precision turn initiation, <strong>The Multi-managed Snowboard</strong> uses a classic 159.0 cm profile and monochrome sketch artwork built for all-day groomer control.</p><ul>
+<li>
+<strong>Specs:</strong> 159.0 cm length with reinforced 4x4 binding insert pack.</li>
+<li>
+<strong>Character:</strong> Predictable mid-stiff longitudinal flex minimizes chatter at speed.</li>
+<li>
+<strong>Base:</strong> Low-friction matte base retains hot wax evenly.</li>
+</ul>",Multi-managed Vendor,,snowboard,"Premium, Snow, Snowboard, Sport, Winter",true,Title,Default Title,,,,,,,,sku-managed-1,0.0,shopify,deny,manual,629.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_9129b69a-0c7b-4f66-b6cf-c4222f18028a.jpg?v=1796821334,1,Monochrome black outline illustration top and character H base snowboard,false,Multi-Managed 159cm Precision Snowboard | PeakDrift,Monochrome illustration 159 cm precision snowboard with mid-stiff longitudinal flex and reinforced 4x4 binding inserts.,Standard 4x4,159.0cm,,kg,,,,,,active,,,,
+the-out-of-stock-snowboard,The Out of Stock Snowboard,"<p><strong>The Out of Stock Snowboard</strong> showcases sold-out seasonal inventory handling alongside PeakDrift's high-traction geometric freestyle deck specification.</p><ul>
+<li>
+<strong>Status behavior:</strong> Zero available stock keeps the checkout add button disabled without hiding the specification URL or schema.</li>
+<li>
+<strong>Alternative recommendation:</strong> Compare available 159 cm models like The Complete Snowboard.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"Accessory, Sport, Winter",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,885.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main_f44a9605-cd62-464d-b095-d45cdaa0d0d7.jpg?v=1796821331,1,Navy and turquoise geometric circle snowboard top and dark base deck,false,The Out of Stock Snowboard (Sold Out) | PeakDrift,View specifications for The Out of Stock Snowboard and compare in-stock 159 cm all-mountain alternatives in the PeakDrift catalog.,Standard 4x4,158.0cm,,kg,,,,,,active,,,,
+the-videographer-snowboard,The Videographer Snowboard,"<p>Stable enough for smooth follow-cam handheld lines at speed, <strong>The Videographer Snowboard</strong> combines damped torsion with forest-silhouette turquoise graphics.</p><ul>
+<li>
+<strong>Terrain:</strong> Smooth high-speed groomers, side-country traverses, and resort parks.</li>
+<li>
+<strong>Damping:</strong> Rubberized sidewall dampening reduces chatter for steadier chase runs.</li>
+<li>
+<strong>Design:</strong> Deep spruce forest artwork paired with cursive Hydrogen base art.</li>
+</ul>",Quadvexa Demo Store,,snowboard,"",true,Title,Default Title,,,,,,,,,0.0,shopify,deny,manual,885.95,,true,true,,,,,"",https://cdn.shopify.com/s/files/1/0866/3033/4692/files/Main.jpg?v=1796821332,1,Turquoise pine forest top sheet and teal cursive base snowboard,false,Videographer Smooth-Tracking Snowboard | PeakDrift,Carve steady high-speed resort chase lines on The Videographer Snowboard featuring damped torsion and turquoise tree artwork.,Universal 4x2,158.0cm,,kg,,,,,,active,,,,

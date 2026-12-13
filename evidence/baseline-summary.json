@@ -1,0 +1,1265 @@
+{
+  "auditedAt": "2026-12-09T13:30:04.143Z",
+  "mode": "baseline",
+  "origin": "http://127.0.0.1:9292",
+  "storeUrl": "https://quadvexa-demo-store.myshopify.com",
+  "strictLoopbackListeners": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 9292,
+      "OwningProcess": 26280
+    }
+  ],
+  "themeCheckSummary": {
+    "valid": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0
+  },
+  "httpProbesSummary": {
+    "robotsStatus": 200,
+    "blocksSingleFilter": false,
+    "blocksMultiFilter": true,
+    "blocksSearch": false,
+    "allowsOaiSearchBot": false,
+    "disallowsGptBot": false,
+    "sitemapChildren": [
+      "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml"
+    ],
+    "sitemapProductsAttemptStatus": 400,
+    "agentsMdStatus": 200,
+    "wellKnownUcpStatus": 204,
+    "faviconIcoStatus": 404,
+    "filterSingleRobots": null,
+    "sortPriceRobots": null,
+    "duplicateCollectionProductCanonical": "https://quadvexa-demo-store.myshopify.com/products/the-collection-snowboard-liquid",
+    "duplicateCollectionProductBreadcrumb": false,
+    "legacyRedirectInitialStatus": 404,
+    "legacyRedirectLocation": null,
+    "true404Status": 404,
+    "shoppingFeedStatus": 200,
+    "shoppingFeedIsRssXml": false,
+    "shoppingFeedItemCount": 0,
+    "productsJsonCount": 13,
+    "livePasswordWallConfirmed": true
+  },
+  "rankxSummary": {
+    "pageReports": {
+      "home": {
+        "exitCode": 0,
+        "summary": "0 error(s), 4 warning(s), 3 info",
+        "title": "Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 267,
+        "h1Count": 1,
+        "types": [
+          "Organization",
+          "SearchAction",
+          "WebSite"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/, not at this URL (http://127.0.0.1:9292/). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "no og:image. Links shared in chat apps and social feeds will show no picture."
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1663 characters (267 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization, SearchAction, WebSite"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "collection-all": {
+        "exitCode": 0,
+        "summary": "0 error(s), 4 warning(s), 3 info",
+        "title": "Products \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 500,
+        "h1Count": 1,
+        "types": [
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/all, not at this URL (http://127.0.0.1:9292/collections/all). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "no og:image. Links shared in chat apps and social feeds will show no picture."
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "3090 characters (500 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "collection-automated": {
+        "exitCode": 0,
+        "summary": "0 error(s), 4 warning(s), 3 info",
+        "title": "Automated Collection \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 347,
+        "h1Count": 1,
+        "types": [
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/automated-collection, not at this URL (http://127.0.0.1:9292/collections/automated-collection). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "no og:image. Links shared in chat apps and social feeds will show no picture."
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2168 characters (347 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "collection-hydrogen": {
+        "exitCode": 0,
+        "summary": "0 error(s), 4 warning(s), 3 info",
+        "title": "Hydrogen \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 285,
+        "h1Count": 1,
+        "types": [
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/hydrogen, not at this URL (http://127.0.0.1:9292/collections/hydrogen). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "no og:image. Links shared in chat apps and social feeds will show no picture."
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1776 characters (285 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "product-complete": {
+        "exitCode": 0,
+        "summary": "0 error(s), 3 warning(s), 4 info",
+        "title": "Complete Snowboard \u2013 Quadvexa Demo Store",
+        "descriptionLen": 35,
+        "words": 190,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product",
+          "ProductGroup"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-complete-snowboard, not at this URL (http://127.0.0.1:9292/products/the-complete-snowboard). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1796821332\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1196 characters (190 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "meta-description-length",
+            "message": "description is only 35 characters"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, Offer, Organization, Product, ProductGroup"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "product-liquid": {
+        "exitCode": 0,
+        "summary": "0 error(s), 5 warning(s), 3 info",
+        "title": "The Collection Snowboard: Liquid \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 155,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-collection-snowboard-liquid, not at this URL (http://127.0.0.1:9292/products/the-collection-snowboard-liquid). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1796821335\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 2 has 1 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "987 characters (155 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, Offer, Organization, Product"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "product-ski-wax": {
+        "exitCode": 0,
+        "summary": "0 error(s), 5 warning(s), 3 info",
+        "title": "Selling Plans Ski Wax \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 241,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product",
+          "ProductGroup"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/selling-plans-ski-wax, not at this URL (http://127.0.0.1:9292/products/selling-plans-ski-wax). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/snowboard_wax.jpg?v=1796821332\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 2 has 1 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1440 characters (241 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, Offer, Organization, Product, ProductGroup"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "product-oos": {
+        "exitCode": 0,
+        "summary": "0 error(s), 5 warning(s), 3 info",
+        "title": "The Out of Stock Snowboard \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 159,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-out-of-stock-snowboard, not at this URL (http://127.0.0.1:9292/products/the-out-of-stock-snowboard). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_f44a9605-cd62-464d-b095-d45cdaa0d0d7.jpg?v=1796821331\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 2 has 1 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "964 characters (159 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, Offer, Organization, Product"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "contact": {
+        "exitCode": 0,
+        "summary": "0 error(s), 4 warning(s), 3 info",
+        "title": "Contact \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 93,
+        "h1Count": 1,
+        "types": [
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/pages/contact, not at this URL (http://127.0.0.1:9292/pages/contact). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "no og:image. Links shared in chat apps and social feeds will show no picture."
+          },
+          {
+            "level": "warn",
+            "rule": "json-ld-placeholder",
+            "message": "JSON-LD block 1 has 9 empty string value(s)"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "597 characters (93 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      }
+    },
+    "crawlFindings": [
+      {
+        "level": "warn",
+        "rule": "canonical-elsewhere",
+        "message": "18 crawled pages declare a canonical pointing at another URL, so engines index that URL instead; internal links should point at the canonical: http://127.0.0.1:9292/ -> https://quadvexa-demo-store.myshopify.com/, http://127.0.0.1:9292/pages/contact -> https://quadvexa-demo-store.myshopify.com/pages/contact, http://127.0.0.1:9292/cart -> https://quadvexa-demo-store.myshopify.com/cart and 15 more",
+        "affects": 18,
+        "urls": [
+          "http://127.0.0.1:9292/",
+          "http://127.0.0.1:9292/pages/contact",
+          "http://127.0.0.1:9292/cart",
+          "http://127.0.0.1:9292/collections/all",
+          "http://127.0.0.1:9292/products/gift-card",
+          "http://127.0.0.1:9292/products/selling-plans-ski-wax",
+          "http://127.0.0.1:9292/products/the-3p-fulfilled-snowboard",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-hydrogen",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-liquid",
+          "http://127.0.0.1:9292/products/the-complete-snowboard",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-oxygen",
+          "http://127.0.0.1:9292/products/the-compare-at-price-snowboard",
+          "http://127.0.0.1:9292/policies/privacy-policy",
+          "http://127.0.0.1:9292/products/the-inventory-not-tracked-snowboard",
+          "http://127.0.0.1:9292/products/the-multi-location-snowboard",
+          "http://127.0.0.1:9292/products/the-out-of-stock-snowboard",
+          "http://127.0.0.1:9292/products/the-multi-managed-snowboard",
+          "http://127.0.0.1:9292/products/the-videographer-snowboard"
+        ]
+      },
+      {
+        "level": "not-checked",
+        "rule": "sitemap-coverage",
+        "message": "no sitemap was read, so pages missing from it and sitemap URLs nothing links to were not checked",
+        "affects": 0,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "sitemap",
+        "message": "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml: HTTP 404",
+        "affects": 0,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "external-links",
+        "message": "21 link(s) to other hosts were not followed or checked",
+        "affects": 0,
+        "urls": []
+      }
+    ],
+    "crawlFacts": null,
+    "sitemapFindings": [
+      {
+        "level": "error",
+        "rule": "sitemap-fetch",
+        "message": "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml returned HTTP 404"
+      }
+    ],
+    "sitemapExitCode": 1,
+    "crawlersFindings": [
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 9: section \"Shop skill \u2014 recommended\" has 3 list entries (lines 9 to 11) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:no-deep-headings",
+        "message": "line 19: H3 headings are not part of the format; only one H1 and H2 section headers are defined"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:no-deep-headings",
+        "message": "line 27: H3 headings are not part of the format; only one H1 and H2 section headers are defined"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 31: section \"UCP integration\" has 2 list entries (lines 31 to 32) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 40: section \"Interaction guidelines\" has 5 list entries (lines 40 to 44) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 50: section \"Read-only browsing\" has 4 list entries (lines 50 to 53) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 59: section \"Store Policies\" has 1 list entry (line 59) that is not a \"- [name](url)\" link; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 68: section \"Platform\" has 5 list entries (lines 68 to 73) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "info",
+        "rule": "probe-caveat",
+        "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+      }
+    ],
+    "crawlersExitCode": 0,
+    "gscExitCode": 0
+  },
+  "playwrightSummary": {
+    "preConsentCheck": {
+      "cookieNamesBeforeAction": [
+        "_shopify_analytics",
+        "_shopify_marketing",
+        "localization",
+        "cart_currency",
+        "_shopify_cmp",
+        "_shop_app_essential"
+      ],
+      "shopifyTrackingCookiesPresent": [
+        "_shopify_analytics",
+        "_shopify_marketing",
+        "localization",
+        "_shopify_cmp"
+      ],
+      "consentBannerVisible": false
+    },
+    "variantAndCartFlow": {
+      "urlAfterVariantSelect": "http://127.0.0.1:9292/products/the-complete-snowboard?variant=68831482118372",
+      "variantQueryApplied": true,
+      "cartItemCount": 0,
+      "firstItemTitle": null,
+      "firstItemVariantTitle": null,
+      "firstItemPriceCents": null,
+      "cartHeadingText": "Your cart"
+    },
+    "outOfStockCheck": {
+      "disabled": true,
+      "buttonText": "Sold out"
+    },
+    "pageChecks": {
+      "desktop": {
+        "home": {
+          "title": "Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Quadvexa Demo Store"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 9,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "catalog": {
+          "title": "Products \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nProducts"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 18,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "collectionHydrogen": {
+          "title": "Hydrogen \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nHydrogen"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 6,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "productComplete": {
+          "title": "Complete Snowboard \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Complete Snowboard"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 2,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 17,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            {
+              "id": "label",
+              "impact": "critical",
+              "nodes": 1,
+              "help": "Form elements must have labels"
+            }
+          ]
+        },
+        "productOos": {
+          "title": "The Out of Stock Snowboard \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Out of Stock Snowboard"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 2,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 17,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            {
+              "id": "label",
+              "impact": "critical",
+              "nodes": 1,
+              "help": "Form elements must have labels"
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Contact"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 6,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        }
+      },
+      "mobile": {
+        "home": {
+          "title": "Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Quadvexa Demo Store"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 15,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "catalog": {
+          "title": "Products \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nProducts"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 21,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "collectionHydrogen": {
+          "title": "Hydrogen \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nHydrogen"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 1,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 2,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            }
+          ]
+        },
+        "productComplete": {
+          "title": "Complete Snowboard \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Complete Snowboard"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 2,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 11,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            {
+              "id": "label",
+              "impact": "critical",
+              "nodes": 1,
+              "help": "Form elements must have labels"
+            }
+          ]
+        },
+        "productOos": {
+          "title": "The Out of Stock Snowboard \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Out of Stock Snowboard"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 2,
+          "violations": [
+            {
+              "id": "color-contrast",
+              "impact": "serious",
+              "nodes": 11,
+              "help": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            {
+              "id": "label",
+              "impact": "critical",
+              "nodes": 1,
+              "help": "Form elements must have labels"
+            }
+          ]
+        },
+        "contact": {
+          "title": "Contact \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Contact"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 0,
+          "violations": []
+        }
+      }
+    },
+    "externalNetworkHosts": [
+      "cdn.shopify.com",
+      "quadvexa-demo-store.myshopify.com",
+      "otlp-http-production.shopifysvc.com",
+      "shop.app",
+      "monorail-edge.shopifysvc.com",
+      "error-analytics-sessions-production.shopifysvc.com"
+    ]
+  },
+  "lighthouse": {
+    "home": {
+      "mobile": {
+        "runs": [
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 62,
+              "accessibility": 96,
+              "bestPractices": 57,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 3371,
+              "lcpMs": 5115,
+              "cls": 0,
+              "tbtMs": 358,
+              "speedIndexMs": 5478,
+              "ttfbMs": 1124
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 62,
+              "accessibility": 96,
+              "bestPractices": 57,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 3256,
+              "lcpMs": 6039,
+              "cls": 0,
+              "tbtMs": 309,
+              "speedIndexMs": 5289,
+              "ttfbMs": 1124
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 63,
+              "accessibility": 96,
+              "bestPractices": 57,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 3345,
+              "lcpMs": 5179,
+              "cls": 0,
+              "tbtMs": 302,
+              "speedIndexMs": 6085,
+              "ttfbMs": 1134
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 62,
+          "accessibility": 96,
+          "bestPractices": 57,
+          "seo": 92
+        },
+        "medianMetrics": {
+          "fcpMs": 3345,
+          "lcpMs": 5179,
+          "cls": 0,
+          "tbtMs": 309,
+          "speedIndexMs": 5478,
+          "ttfbMs": 1124
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 91,
+              "accessibility": 96,
+              "bestPractices": 56,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 865,
+              "lcpMs": 1168,
+              "cls": 0.0036,
+              "tbtMs": 24,
+              "speedIndexMs": 2484,
+              "ttfbMs": 2215
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 93,
+              "accessibility": 96,
+              "bestPractices": 56,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 851,
+              "lcpMs": 1206,
+              "cls": 0,
+              "tbtMs": 0,
+              "speedIndexMs": 1930,
+              "ttfbMs": 1156
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 93,
+              "accessibility": 96,
+              "bestPractices": 56,
+              "seo": 92
+            },
+            "metrics": {
+              "fcpMs": 844,
+              "lcpMs": 1204,
+              "cls": 0,
+              "tbtMs": 0,
+              "speedIndexMs": 1943,
+              "ttfbMs": 1215
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 93,
+          "accessibility": 96,
+          "bestPractices": 56,
+          "seo": 92
+        },
+        "medianMetrics": {
+          "fcpMs": 851,
+          "lcpMs": 1204,
+          "cls": 0,
+          "tbtMs": 0,
+          "speedIndexMs": 1943,
+          "ttfbMs": 1215
+        }
+      }
+    },
+    "product": {
+      "mobile": {
+        "runs": [
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 53,
+              "accessibility": 93,
+              "bestPractices": 57,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5425,
+              "lcpMs": 10600,
+              "cls": 0.0019,
+              "tbtMs": 291,
+              "speedIndexMs": 7063,
+              "ttfbMs": 2175
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 59,
+              "accessibility": 93,
+              "bestPractices": 57,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5545,
+              "lcpMs": 8936,
+              "cls": 0.0019,
+              "tbtMs": 149,
+              "speedIndexMs": 6206,
+              "ttfbMs": 1194
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 42,
+              "accessibility": 93,
+              "bestPractices": 57,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5567,
+              "lcpMs": 9317,
+              "cls": 0.0019,
+              "tbtMs": 758,
+              "speedIndexMs": 5861,
+              "ttfbMs": 1151
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 53,
+          "accessibility": 93,
+          "bestPractices": 57,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 5545,
+          "lcpMs": 9317,
+          "cls": 0.0019,
+          "tbtMs": 291,
+          "speedIndexMs": 6206,
+          "ttfbMs": 1194
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 85,
+              "accessibility": 93,
+              "bestPractices": 56,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 1205,
+              "lcpMs": 2007,
+              "cls": 0.0014,
+              "tbtMs": 19,
+              "speedIndexMs": 1868,
+              "ttfbMs": 1147
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 84,
+              "accessibility": 93,
+              "bestPractices": 56,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 1213,
+              "lcpMs": 2093,
+              "cls": 0,
+              "tbtMs": 24,
+              "speedIndexMs": 1944,
+              "ttfbMs": 1172
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 90,
+              "accessibility": 93,
+              "bestPractices": 56,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 948,
+              "lcpMs": 1531,
+              "cls": 0,
+              "tbtMs": 14,
+              "speedIndexMs": 1927,
+              "ttfbMs": 1201
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 85,
+          "accessibility": 93,
+          "bestPractices": 56,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 1205,
+          "lcpMs": 2007,
+          "cls": 0,
+          "tbtMs": 19,
+          "speedIndexMs": 1927,
+          "ttfbMs": 1172
+        }
+      }
+    }
+  }
+}

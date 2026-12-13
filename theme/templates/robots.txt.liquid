@@ -1,0 +1,65 @@
+# PeakDrift Alpine Co. — Quadvexa Shopify Demo Store (remediated robots.txt.liquid)
+{% for group in robots.default_groups %}
+{{- group.user_agent -}}
+{% for rule in group.rules %}
+{{ rule }}
+{% endfor %}
+{% if group.user_agent.value == '*' %}
+Disallow: /collections/*filter*
+Disallow: /collections/*?sort_by=*
+Disallow: /*?*sort_by=*
+Disallow: /search
+{% endif %}
+{% if group.sitemap != blank %}
+{{ group.sitemap }}
+{% endif %}
+{% endfor %}
+
+# Explicit AI Search vs Training Crawler Policies (GEO / AEO)
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+
+User-agent: Applebot
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /orders
+
+User-agent: GPTBot
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Google-Extended
+Disallow: /
+
+User-agent: ClaudeBot
+Disallow: /
+
+User-agent: Bytespider
+Disallow: /
+
+User-agent: FacebookBot
+Disallow: /

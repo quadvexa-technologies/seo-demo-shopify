@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "changed": true,
+  "theme": {
+    "id": "191756435684",
+    "name": "qv-demo03-dawn-remediated-v1",
+    "role": "unpublished",
+    "storeDomain": "quadvexa-demo-store.myshopify.com",
+    "previewUrl": "https://quadvexa-demo-store.myshopify.com?preview_theme_id=191756435684",
+    "editorUrl": "https://quadvexa-demo-store.myshopify.com/admin/themes/191756435684/editor"
+  },
+  "issues": []
+}

@@ -1,0 +1,70 @@
+{
+  "executedAt": "2026-12-09T14:30:05.514Z",
+  "previewThemeId": "191756435684",
+  "storeUrl": "https://quadvexa-demo-store.myshopify.com",
+  "passwordUnlockConfirmed": true,
+  "privacyBannerAccepted": false,
+  "variantSelectedUrl": "https://quadvexa-demo-store.myshopify.com/products/the-complete-snowboard?variant=68831482118372",
+  "cartVerified": true,
+  "checkoutUrlReached": "https://quadvexa-demo-store.myshopify.com/checkouts/cn/hWNK5cKPAfh2TerN24p5eTG0/en-in",
+  "bogusPaymentSubmitted": true,
+  "orderConfirmationUrl": "https://quadvexa-demo-store.myshopify.com/checkouts/cn/hWNK5cKPAfh2TerN24p5eTG0/en-in/thank-you",
+  "orderNumberText": "Confirmation #RP801K85Y",
+  "notes": [],
+  "livePreviewTagCheck": {
+    "home": {
+      "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+      "canonical": "https://quadvexa-demo-store.myshopify.com/",
+      "ogUrl": "https://quadvexa-demo-store.myshopify.com/",
+      "ogImage": "https://quadvexa-demo-store.myshopify.com/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908",
+      "ogImageIsHttps": true,
+      "descriptionLength": 133,
+      "h1": "All-Mountain Snowboards & Cold-Snow Ski Wax"
+    },
+    "productComplete": {
+      "title": "The Complete Snowboard (5 Editions, 159cm) | PeakDrift \u2013 Quadvexa Demo Store",
+      "canonical": "https://quadvexa-demo-store.myshopify.com/products/the-complete-snowboard",
+      "ogUrl": "https://quadvexa-demo-store.myshopify.com/products/the-complete-snowboard",
+      "ogImage": "https://quadvexa-demo-store.myshopify.com/cdn/shop/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1796821332&width=1200",
+      "ogImageIsHttps": true,
+      "descriptionLength": 130,
+      "h1": "The Complete Snowboard"
+    },
+    "buyingGuide": {
+      "title": "Snowboard Sizing & Ski Wax Buying Guide | PeakDrift \u2013 Quadvexa Demo Store",
+      "canonical": "https://quadvexa-demo-store.myshopify.com/pages/alpine-buying-guide",
+      "ogUrl": "https://quadvexa-demo-store.myshopify.com/pages/alpine-buying-guide",
+      "ogImage": "https://quadvexa-demo-store.myshopify.com/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908",
+      "ogImageIsHttps": true,
+      "descriptionLength": 158,
+      "h1": "Alpine Buying Guide & FAQ"
+    }
+  },
+  "cartItems": [
+    {
+      "title": "The Complete Snowboard - Dawn",
+      "variantTitle": "Dawn",
+      "quantity": 1,
+      "linePrice": 69995
+    }
+  ],
+  "cardFrameResults": {
+    "number": {
+      "matched": true,
+      "meta": "card-fields-number-jtcsby7ibt2b8wlp Card number card-fields-number-jtcsby7ibt2b8wlp"
+    },
+    "expiry": {
+      "matched": true,
+      "meta": "card-fields-expiry-xoqvgg2xtchozp0c Expiration date (MM / YY) card-fields-expiry-xoqvgg2xtchozp0c"
+    },
+    "cvv": {
+      "matched": true,
+      "meta": "card-fields-verification_value-2jxp0lewjvakn2fl Security code card-fields-verification_value-2jxp0lewjvakn2fl"
+    },
+    "name": {
+      "matched": true,
+      "meta": "card-fields-name-ysry7kdkpvd33i2t Name on card card-fields-name-ysry7kdkpvd33i2t"
+    }
+  },
+  "thankYouConfirmed": true
+}

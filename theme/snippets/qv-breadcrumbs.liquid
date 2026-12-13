@@ -1,0 +1,105 @@
+{%- doc -%}
+  Renders semantic accessible UI breadcrumbs and matching BreadcrumbList JSON-LD without duplicating Product or Organization schemas.
+{%- enddoc -%}
+{%- unless template.name == 'index' or template.name == '404' or template.name == 'cart' -%}
+  {%- assign base_url = shop.url -%}
+  <nav class="qv-breadcrumbs page-width" aria-label="Breadcrumb">
+    <ol class="qv-breadcrumbs__list">
+      <li class="qv-breadcrumbs__item">
+        <a class="qv-breadcrumbs__link" href="{{ routes.root_url }}">Home</a>
+      </li>
+      {%- if template.name == 'collection' -%}
+        <li class="qv-breadcrumbs__item" aria-current="page">
+          <span>{{ collection.title | escape }}</span>
+        </li>
+      {%- elsif template.name == 'product' -%}
+        <li class="qv-breadcrumbs__item">
+          <a class="qv-breadcrumbs__link" href="{{ routes.all_products_collection_url }}">Catalog</a>
+        </li>
+        {%- if collection and collection.handle != 'all' -%}
+          <li class="qv-breadcrumbs__item">
+            <a class="qv-breadcrumbs__link" href="{{ collection.url }}">{{ collection.title | escape }}</a>
+          </li>
+        {%- endif -%}
+        <li class="qv-breadcrumbs__item" aria-current="page">
+          <span>{{ product.title | escape }}</span>
+        </li>
+      {%- elsif template.name == 'page' -%}
+        <li class="qv-breadcrumbs__item" aria-current="page">
+          <span>{{ page.title | escape }}</span>
+        </li>
+      {%- endif -%}
+    </ol>
+  </nav>
+
+  {%- if template.name == 'collection' -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": {{ base_url | append: routes.root_url | json }}
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ collection.title | json }},
+            "item": {{ base_url | append: collection.url | json }}
+          }
+        ]
+      }
+    </script>
+  {%- elsif template.name == 'product' -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": {{ base_url | append: routes.root_url | json }}
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "Catalog",
+            "item": {{ base_url | append: routes.all_products_collection_url | json }}
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": {{ product.title | json }},
+            "item": {{ base_url | append: product.url | json }}
+          }
+        ]
+      }
+    </script>
+  {%- elsif template.name == 'page' -%}
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": {{ base_url | append: routes.root_url | json }}
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": {{ page.title | json }},
+            "item": {{ base_url | append: page.url | json }}
+          }
+        ]
+      }
+    </script>
+  {%- endif -%}
+{%- endunless -%}

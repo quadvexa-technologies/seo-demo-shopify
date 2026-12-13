@@ -1,0 +1,13 @@
+{
+  "status": "success",
+  "changed": true,
+  "theme": {
+    "id": "191754862820",
+    "name": "qv-demo03-dawn-baseline-v16-2-0",
+    "role": "unpublished",
+    "storeDomain": "quadvexa-demo-store.myshopify.com",
+    "previewUrl": "https://quadvexa-demo-store.myshopify.com?preview_theme_id=191754862820",
+    "editorUrl": "https://quadvexa-demo-store.myshopify.com/admin/themes/191754862820/editor"
+  },
+  "issues": []
+}

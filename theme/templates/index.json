@@ -1,0 +1,124 @@
+{
+  "sections": {
+    "image_banner": {
+      "type": "image-banner",
+      "blocks": {
+        "heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "All-Mountain Snowboards &amp; Cold-Snow Ski Wax",
+            "heading_size": "h1"
+          }
+        },
+        "text": {
+          "type": "text",
+          "settings": {
+            "text": "Compare true-twin park boards, carving decks, and hydrocarbon glide wax tuned for variable winter terrain at PeakDrift Alpine Co. (Quadvexa Demo Store).",
+            "text_style": "body"
+          }
+        },
+        "button": {
+          "type": "buttons",
+          "settings": {
+            "button_label_1": "Shop All Snowboards",
+            "button_link_1": "shopify://collections/all",
+            "button_style_secondary_1": false,
+            "button_label_2": "Sizing & Buying Guide",
+            "button_link_2": "shopify://pages/alpine-buying-guide",
+            "button_style_secondary_2": true
+          }
+        }
+      },
+      "block_order": [
+        "heading",
+        "text",
+        "button"
+      ],
+      "settings": {
+        "image_overlay_opacity": 10,
+        "image_height": "medium",
+        "desktop_content_position": "middle-left",
+        "show_text_box": false,
+        "use_h1": true,
+        "image_behavior": "none",
+        "desktop_content_alignment": "left",
+        "color_scheme": "scheme-3",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": false,
+        "show_text_below": false
+      }
+    },
+    "answer_first_intro": {
+      "type": "rich-text",
+      "blocks": {
+        "intro_heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "Built for Confident All-Mountain Riding",
+            "heading_size": "h2"
+          }
+        },
+        "intro_text": {
+          "type": "text",
+          "settings": {
+            "text": "<p>PeakDrift Alpine Co. pairs structured snowboard length specifications (154 cm to 160 cm), binding mount compatibility (Standard 4x4, Optimistic, and Universal 4x2), and temperature-tuned ski wax inside a reproducible Quadvexa Shopify Dawn v16.2.0 demonstration catalog.</p>"
+          }
+        },
+        "intro_button": {
+          "type": "button",
+          "settings": {
+            "button_label": "Read Sizing & Wax Guide",
+            "button_link": "shopify://pages/alpine-buying-guide",
+            "button_style_secondary": true
+          }
+        }
+      },
+      "block_order": [
+        "intro_heading",
+        "intro_text",
+        "intro_button"
+      ],
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "scheme-1",
+        "full_width": true,
+        "padding_top": 32,
+        "padding_bottom": 16
+      }
+    },
+    "featured_collection": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Featured Alpine Quiver",
+        "heading_size": "h2",
+        "description": "<p>In-stock snowboards, seasonal comparison models, and all-temperature glide wax in our demonstration storefront.</p>",
+        "show_description": false,
+        "description_style": "body",
+        "collection": "all",
+        "products_to_show": 8,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-1",
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "solid",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": false,
+        "image_ratio": "adapt",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "padding_top": 28,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "image_banner",
+    "answer_first_intro",
+    "featured_collection"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "executedAt": "2026-12-09T14:33:08.246Z",
+  "preservedLiveThemeId": "191754698980",
+  "preservedBaselineThemeId": "191754862820",
+  "preservedRemediatedThemeId": "191756435684",
+  "disposableThemeId": "191757615332",
+  "disposableThemeName": "qv-demo03-rollback-drill",
+  "corruptedStateObserved": {
+    "themeId": "191757615332",
+    "homeCheck": {
+      "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+      "h1": "All-Mountain Snowboards & Cold-Snow Ski Wax",
+      "faviconIncludesQvSvg": true,
+      "hasSimulatedDefectMarker": true,
+      "orgHasEmptySameAs": false
+    },
+    "filterCheck": {
+      "robotsMeta": null,
+      "canonical": "https://quadvexa-demo-store.myshopify.com/collections/all"
+    },
+    "productCheck": {
+      "h1": "The Complete Snowboard",
+      "hasBreadcrumbList": true,
+      "hasProductGroup": true
+    },
+    "feedItemCount": 22
+  },
+  "restoredStateObserved": {
+    "themeId": "191757615332",
+    "homeCheck": {
+      "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+      "h1": "All-Mountain Snowboards & Cold-Snow Ski Wax",
+      "faviconIncludesQvSvg": true,
+      "hasSimulatedDefectMarker": false,
+      "orgHasEmptySameAs": false
+    },
+    "filterCheck": {
+      "robotsMeta": "noindex, follow",
+      "canonical": "https://quadvexa-demo-store.myshopify.com/collections/all"
+    },
+    "productCheck": {
+      "h1": "The Complete Snowboard",
+      "hasBreadcrumbList": true,
+      "hasProductGroup": true
+    },
+    "feedItemCount": 22
+  },
+  "remediatedThemeCheck": {
+    "valid": true,
+    "errorCount": 0,
+    "warningCount": 27,
+    "infoCount": 0
+  },
+  "disposableThemeDeleted": true,
+  "beforeThemes": {
+    "themes": [
+      {
+        "id": "191754698980",
+        "name": "test-data",
+        "role": "live",
+        "processing": false
+      },
+      {
+        "id": "191754600676",
+        "name": "Horizon",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191754666212",
+        "name": "debut-vintage-theme",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191754862820",
+        "name": "qv-demo03-dawn-baseline-v16-2-0",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191756435684",
+        "name": "qv-demo03-dawn-remediated-v1",
+        "role": "unpublished",
+        "processing": false
+      }
+    ]
+  },
+  "afterThemes": {
+    "themes": [
+      {
+        "id": "191754698980",
+        "name": "test-data",
+        "role": "live",
+        "processing": false
+      },
+      {
+        "id": "191754600676",
+        "name": "Horizon",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191754666212",
+        "name": "debut-vintage-theme",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191754862820",
+        "name": "qv-demo03-dawn-baseline-v16-2-0",
+        "role": "unpublished",
+        "processing": false
+      },
+      {
+        "id": "191756435684",
+        "name": "qv-demo03-dawn-remediated-v1",
+        "role": "unpublished",
+        "processing": false
+      }
+    ]
+  },
+  "rollbackPushResult": {
+    "status": "success",
+    "changed": true,
+    "theme": {
+      "id": "191757615332",
+      "name": "qv-demo03-rollback-drill",
+      "role": "unpublished",
+      "storeDomain": "quadvexa-demo-store.myshopify.com",
+      "previewUrl": "https://quadvexa-demo-store.myshopify.com?preview_theme_id=191757615332",
+      "editorUrl": "https://quadvexa-demo-store.myshopify.com/admin/themes/191757615332/editor"
+    },
+    "issues": []
+  },
+  "rollbackVerifiedClean": true
+}

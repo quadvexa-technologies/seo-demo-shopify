@@ -1,0 +1,1387 @@
+{
+  "auditedAt": "2026-12-09T14:23:13.827Z",
+  "mode": "post-fix",
+  "origin": "http://127.0.0.1:9292",
+  "storeUrl": "https://quadvexa-demo-store.myshopify.com",
+  "strictLoopbackListeners": [
+    {
+      "LocalAddress": "127.0.0.1",
+      "LocalPort": 9292,
+      "OwningProcess": 3564
+    }
+  ],
+  "themeCheckSummary": {
+    "valid": true,
+    "errorCount": 0,
+    "warningCount": 27,
+    "infoCount": 0
+  },
+  "httpProbesSummary": {
+    "robotsStatus": 200,
+    "blocksSingleFilter": true,
+    "blocksMultiFilter": true,
+    "blocksSearch": true,
+    "allowsOaiSearchBot": true,
+    "disallowsGptBot": true,
+    "sitemapChildren": [
+      "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml"
+    ],
+    "sitemapProductsAttemptStatus": 400,
+    "agentsMdStatus": 200,
+    "wellKnownUcpStatus": 204,
+    "faviconIcoStatus": 404,
+    "filterSingleRobots": "noindex, follow",
+    "sortPriceRobots": "noindex, follow",
+    "duplicateCollectionProductCanonical": "https://quadvexa-demo-store.myshopify.com/products/the-collection-snowboard-liquid",
+    "duplicateCollectionProductBreadcrumb": true,
+    "legacyRedirectInitialStatus": 301,
+    "legacyRedirectLocation": "/collections/all",
+    "true404Status": 404,
+    "shoppingFeedStatus": 200,
+    "shoppingFeedIsRssXml": true,
+    "shoppingFeedItemCount": 22,
+    "productsJsonCount": 13,
+    "livePasswordWallConfirmed": true
+  },
+  "rankxSummary": {
+    "pageReports": {
+      "home": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+        "descriptionLen": 133,
+        "words": 388,
+        "h1Count": 1,
+        "types": [
+          "Organization",
+          "SearchAction",
+          "WebSite"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/, not at this URL (http://127.0.0.1:9292/). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2603 characters (388 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 85 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Organization, SearchAction, WebSite"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 22 words and opens with a plain statement, not a question or preamble: \"Compare true-twin park boards, carving decks, and hydrocarbon glide wax tuned for variable winter terrain at P...\""
+          }
+        ]
+      },
+      "collection-all": {
+        "exitCode": 0,
+        "summary": "0 error(s), 3 warning(s), 3 info",
+        "title": "Products \u2013 Quadvexa Demo Store",
+        "descriptionLen": 0,
+        "words": 538,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "meta-description",
+            "message": "no meta description. Google writes its own snippet more often than not, but without one it always does."
+          },
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/all, not at this URL (http://127.0.0.1:9292/collections/all). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "3390 characters (538 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "no paragraph of 8 or more words found to judge the opening"
+          }
+        ]
+      },
+      "collection-automated": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 5 info",
+        "title": "All-Mountain Resort Snowboards (Under Rs. 800) | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 236,
+        "words": 425,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/automated-collection, not at this URL (http://127.0.0.1:9292/collections/automated-collection). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2793 characters (425 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 80 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "meta-description-length",
+            "message": "description is 236 characters; around 150 to 160 fits most desktop results (Google sets no limit and truncates by width)"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 29 words and opens with a plain statement, not a question or preamble: \"Browse our curated sub-Rs. 800 all-mountain snowboard lineup automatically grouped by PeakDrift Alpine demo pr...\""
+          }
+        ]
+      },
+      "collection-hydrogen": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 5 info",
+        "title": "Hydrogen Series Snowboards (Liquid & Oxygen) | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 212,
+        "words": 363,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/collections/hydrogen, not at this URL (http://127.0.0.1:9292/collections/hydrogen). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2381 characters (363 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 78 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "meta-description-length",
+            "message": "description is 212 characters; around 150 to 160 fits most desktop results (Google sets no limit and truncates by width)"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 30 words and opens with a plain statement, not a question or preamble: \"Explore the Hydrogen Freestyle & Freeride Series featuring the flagship Liquid, Hydrogen, and Oxygen decks. Ea...\""
+          }
+        ]
+      },
+      "product-complete": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "The Complete Snowboard (5 Editions, 159cm) | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 130,
+        "words": 329,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "BreadcrumbList",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "ProductGroup"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-complete-snowboard, not at this URL (http://127.0.0.1:9292/products/the-complete-snowboard). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_589fc064-24a2-4236-9eaf-13b2bd35d21d.jpg?v=1796821332&width=1200\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2235 characters (329 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 76 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, BreadcrumbList, ListItem, Offer, Organization, Product, ProductGroup"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 24 words and opens with a plain statement, not a question or preamble: \"Designed as our flagship one-board quiver, The Complete Snowboard pairs a balanced hybrid camber-rocker profil...\""
+          }
+        ]
+      },
+      "product-liquid": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "Liquid All-Mountain Freeride Snowboard | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 132,
+        "words": 294,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "BreadcrumbList",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-collection-snowboard-liquid, not at this URL (http://127.0.0.1:9292/products/the-collection-snowboard-liquid). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_b13ad453-477c-4ed1-9b43-81f3345adfd6.jpg?v=1796821335&width=1200\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2060 characters (294 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 72 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, BreadcrumbList, ListItem, Offer, Organization, Product"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 22 words and opens with a plain statement, not a question or preamble: \"Flow effortlessly across chop, bowls, and tree runs with The Collection Snowboard: Liquid, engineered for damp...\""
+          }
+        ]
+      },
+      "product-ski-wax": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "All-Temp & Cold Ski Wax Blocks | PeakDrift Alpine Co. \u2013 Quadvexa Demo Store",
+        "descriptionLen": 136,
+        "words": 369,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "BreadcrumbList",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product",
+          "ProductGroup"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/selling-plans-ski-wax, not at this URL (http://127.0.0.1:9292/products/selling-plans-ski-wax). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/snowboard_wax.jpg?v=1796821332&width=1200\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2380 characters (369 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 75 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, BreadcrumbList, ListItem, Offer, Organization, Product, ProductGroup"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 20 words and opens with a plain statement, not a question or preamble: \"Maintain consistent glide speed and base durability across variable packed powder and damp spring snow with Se...\""
+          }
+        ]
+      },
+      "product-oos": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "The Out of Stock Snowboard (Sold Out) | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 130,
+        "words": 298,
+        "h1Count": 1,
+        "types": [
+          "Brand",
+          "BreadcrumbList",
+          "ListItem",
+          "Offer",
+          "Organization",
+          "Product"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/products/the-out-of-stock-snowboard, not at this URL (http://127.0.0.1:9292/products/the-out-of-stock-snowboard). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/files/Main_f44a9605-cd62-464d-b095-d45cdaa0d0d7.jpg?v=1796821331&width=1200\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2016 characters (298 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 71 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: Brand, BreadcrumbList, ListItem, Offer, Organization, Product"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 17 words and opens with a plain statement, not a question or preamble: \"The Out of Stock Snowboard showcases sold-out seasonal inventory handling alongside PeakDrift's high-traction ...\""
+          }
+        ]
+      },
+      "contact": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "Contact PeakDrift Alpine Co. | Support & Sizing Help \u2013 Quadvexa Demo Store",
+        "descriptionLen": 136,
+        "words": 213,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/pages/contact, not at this URL (http://127.0.0.1:9292/pages/contact). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1469 characters (213 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 74 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 35 words and opens with a question rather than an answer: \"Questions about snowboard sizing, binding compatibility, or seasonal wax selection? Send a demonstration enqui...\""
+          }
+        ]
+      },
+      "buying-guide": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "Snowboard Sizing & Ski Wax Buying Guide | PeakDrift \u2013 Quadvexa Demo Store",
+        "descriptionLen": 158,
+        "words": 381,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/pages/alpine-buying-guide, not at this URL (http://127.0.0.1:9292/pages/alpine-buying-guide). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "2575 characters (381 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 73 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 36 words and opens with a plain statement, not a question or preamble: \"Choosing the right snowboard deck and seasonal glide wax depends on rider weight, boot size, and terrain prefe...\""
+          }
+        ]
+      },
+      "about": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "About PeakDrift Alpine Co. | PeakDrift Demo \u2013 Quadvexa Demo Store",
+        "descriptionLen": 154,
+        "words": 238,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/pages/about, not at this URL (http://127.0.0.1:9292/pages/about). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1739 characters (238 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 65 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 30 words and opens with a plain statement, not a question or preamble: \"PeakDrift Alpine Co. is the fictional winter-sports storefront identity created inside Quadvexa's isolated Sho...\""
+          }
+        ]
+      },
+      "shipping-returns": {
+        "exitCode": 0,
+        "summary": "0 error(s), 2 warning(s), 4 info",
+        "title": "Shipping, Returns & Warranty | PeakDrift Demo Store \u2013 Quadvexa Demo Store",
+        "descriptionLen": 133,
+        "words": 241,
+        "h1Count": 1,
+        "types": [
+          "BreadcrumbList",
+          "ListItem",
+          "Organization"
+        ],
+        "findings": [
+          {
+            "level": "warn",
+            "rule": "canonical",
+            "message": "canonical points at https://quadvexa-demo-store.myshopify.com/pages/shipping-and-returns, not at this URL (http://127.0.0.1:9292/pages/shipping-and-returns). Search engines will index that URL instead of this one. Correct only if this page is a duplicate."
+          },
+          {
+            "level": "warn",
+            "rule": "og-image",
+            "message": "og:image \"/cdn/shop/t/5/assets/qv-social-share.png?v=116562668740650347891796824908\" is not an absolute URL; the Open Graph protocol requires one"
+          },
+          {
+            "level": "info",
+            "rule": "server-text",
+            "message": "1715 characters (241 words) of visible text in the raw HTML"
+          },
+          {
+            "level": "info",
+            "rule": "title-length",
+            "message": "title is 73 characters; around 60 fits most desktop results (Google sets no limit and truncates the title link by width), so put the words that matter first"
+          },
+          {
+            "level": "info",
+            "rule": "json-ld-types",
+            "message": "@type: BreadcrumbList, ListItem, Organization"
+          },
+          {
+            "level": "info",
+            "rule": "answer-first",
+            "message": "first paragraph has 27 words and opens with a plain statement, not a question or preamble: \"All PeakDrift Alpine Co. orders on this Quadvexa demonstration store use simulated delivery rules and Shopify'...\""
+          }
+        ]
+      }
+    },
+    "crawlFindings": [
+      {
+        "level": "warn",
+        "rule": "canonical-elsewhere",
+        "message": "22 crawled pages declare a canonical pointing at another URL, so engines index that URL instead; internal links should point at the canonical: http://127.0.0.1:9292/ -> https://quadvexa-demo-store.myshopify.com/, http://127.0.0.1:9292/pages/about -> https://quadvexa-demo-store.myshopify.com/pages/about, http://127.0.0.1:9292/pages/alpine-buying-guide -> https://quadvexa-demo-store.myshopify.com/pages/alpine-buying-guide and 19 more",
+        "affects": 22,
+        "urls": [
+          "http://127.0.0.1:9292/",
+          "http://127.0.0.1:9292/pages/about",
+          "http://127.0.0.1:9292/pages/alpine-buying-guide",
+          "http://127.0.0.1:9292/pages/contact",
+          "http://127.0.0.1:9292/collections/all",
+          "http://127.0.0.1:9292/cart",
+          "http://127.0.0.1:9292/products/selling-plans-ski-wax",
+          "http://127.0.0.1:9292/products/gift-card",
+          "http://127.0.0.1:9292/products/the-3p-fulfilled-snowboard",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-hydrogen",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-liquid",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-oxygen",
+          "http://127.0.0.1:9292/products/the-compare-at-price-snowboard",
+          "http://127.0.0.1:9292/products/the-complete-snowboard",
+          "http://127.0.0.1:9292/pages/shipping-and-returns",
+          "http://127.0.0.1:9292/collections/hydrogen",
+          "http://127.0.0.1:9292/policies/privacy-policy",
+          "http://127.0.0.1:9292/products/the-multi-managed-snowboard",
+          "http://127.0.0.1:9292/products/the-inventory-not-tracked-snowboard",
+          "http://127.0.0.1:9292/products/the-out-of-stock-snowboard",
+          "http://127.0.0.1:9292/products/the-multi-location-snowboard",
+          "http://127.0.0.1:9292/products/the-videographer-snowboard"
+        ]
+      },
+      {
+        "level": "warn",
+        "rule": "noindex-linked",
+        "message": "http://127.0.0.1:9292/cart asks not to be indexed (<meta name=\"robots\"> (search engines)) but 21 pages link to it: http://127.0.0.1:9292/, http://127.0.0.1:9292/pages/about, http://127.0.0.1:9292/pages/alpine-buying-guide, http://127.0.0.1:9292/pages/contact, http://127.0.0.1:9292/collections/all and 16 more",
+        "affects": 21,
+        "urls": [
+          "http://127.0.0.1:9292/cart",
+          "http://127.0.0.1:9292/",
+          "http://127.0.0.1:9292/pages/about",
+          "http://127.0.0.1:9292/pages/alpine-buying-guide",
+          "http://127.0.0.1:9292/pages/contact",
+          "http://127.0.0.1:9292/collections/all",
+          "http://127.0.0.1:9292/products/selling-plans-ski-wax",
+          "http://127.0.0.1:9292/products/gift-card",
+          "http://127.0.0.1:9292/products/the-3p-fulfilled-snowboard",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-hydrogen",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-liquid",
+          "http://127.0.0.1:9292/products/the-collection-snowboard-oxygen",
+          "http://127.0.0.1:9292/products/the-compare-at-price-snowboard",
+          "http://127.0.0.1:9292/products/the-complete-snowboard",
+          "http://127.0.0.1:9292/pages/shipping-and-returns",
+          "http://127.0.0.1:9292/collections/hydrogen",
+          "http://127.0.0.1:9292/policies/privacy-policy",
+          "http://127.0.0.1:9292/products/the-multi-managed-snowboard",
+          "http://127.0.0.1:9292/products/the-inventory-not-tracked-snowboard",
+          "http://127.0.0.1:9292/products/the-out-of-stock-snowboard",
+          "http://127.0.0.1:9292/products/the-multi-location-snowboard",
+          "http://127.0.0.1:9292/products/the-videographer-snowboard"
+        ]
+      },
+      {
+        "level": "not-checked",
+        "rule": "sitemap-coverage",
+        "message": "no sitemap was read, so pages missing from it and sitemap URLs nothing links to were not checked",
+        "affects": 0,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "robots-blocked",
+        "message": "1 internal URL(s) are disallowed by robots.txt for this tool and were not fetched, e.g. http://127.0.0.1:9292/search",
+        "affects": 1,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "sitemap",
+        "message": "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml: HTTP 404",
+        "affects": 0,
+        "urls": []
+      },
+      {
+        "level": "info",
+        "rule": "external-links",
+        "message": "25 link(s) to other hosts were not followed or checked",
+        "affects": 0,
+        "urls": []
+      }
+    ],
+    "crawlFacts": null,
+    "sitemapFindings": [
+      {
+        "level": "error",
+        "rule": "sitemap-fetch",
+        "message": "https://quadvexa-demo-store.myshopify.com/sitemap_agentic_discovery.xml returned HTTP 404"
+      }
+    ],
+    "sitemapExitCode": 1,
+    "crawlersFindings": [
+      {
+        "level": "warn",
+        "rule": "search-bot-blocked",
+        "message": "Bytespider is disallowed from / (its own group, rule \"disallow: /\"). ByteDance's Toutiao Search webmaster documentation names Bytespider as the Toutiao Search crawler; it documents no AI use, although third-party logs widely associate Bytespider with AI training collection."
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 9: section \"Shop skill \u2014 recommended\" has 3 list entries (lines 9 to 11) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:no-deep-headings",
+        "message": "line 19: H3 headings are not part of the format; only one H1 and H2 section headers are defined"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:no-deep-headings",
+        "message": "line 27: H3 headings are not part of the format; only one H1 and H2 section headers are defined"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 31: section \"UCP integration\" has 2 list entries (lines 31 to 32) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 40: section \"Interaction guidelines\" has 5 list entries (lines 40 to 44) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 50: section \"Read-only browsing\" has 4 list entries (lines 50 to 53) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 59: section \"Store Policies\" has 1 list entry (line 59) that is not a \"- [name](url)\" link; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "warn",
+        "rule": "llms-txt:link-item",
+        "message": "line 68: section \"Platform\" has 5 list entries (lines 68 to 73) that are not \"- [name](url)\" links; llmstxt.org defines an H2 section as a list of links, with an optional \": notes\" suffix"
+      },
+      {
+        "level": "info",
+        "rule": "control-token-set",
+        "message": "Google-Extended is disallowed (its own group, rule \"disallow: /\"). Blocking Google-Extended does not remove a site from AI Overviews. Search Console's Search generative AI setting does, and so do snippet controls and noindex."
+      },
+      {
+        "level": "info",
+        "rule": "training-bots-blocked",
+        "message": "3 training crawler(s) disallowed from /: GPTBot, ClaudeBot, CCBot. Opting out of training is a choice, not a fault, and does not remove the site from those vendors' search bots."
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "GPTBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "ClaudeBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "CCBot: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "robots-not-enforced",
+        "message": "Bytespider: robots.txt disallows it and the server still served the page (200 ok); compliant crawlers stay away regardless"
+      },
+      {
+        "level": "info",
+        "rule": "probe-caveat",
+        "message": "probes send each crawler's user agent from this machine's IP. Sites that verify crawlers by IP or reverse DNS can treat a probe differently from the real crawler."
+      }
+    ],
+    "crawlersExitCode": 0,
+    "gscExitCode": 0
+  },
+  "playwrightSummary": {
+    "preConsentCheck": {
+      "cookieNamesBeforeAction": [
+        "_shopify_analytics",
+        "_shopify_marketing",
+        "localization",
+        "cart_currency",
+        "_shopify_cmp"
+      ],
+      "shopifyTrackingCookiesPresent": [
+        "_shopify_analytics",
+        "_shopify_marketing",
+        "localization",
+        "_shopify_cmp"
+      ],
+      "consentBannerVisible": false
+    },
+    "variantAndCartFlow": {
+      "urlAfterVariantSelect": "http://127.0.0.1:9292/products/the-complete-snowboard?variant=68831482118372",
+      "variantQueryApplied": true,
+      "cartItemCount": 1,
+      "firstItemTitle": "The Complete Snowboard - Dawn",
+      "firstItemVariantTitle": "Dawn",
+      "firstItemPriceCents": 69995,
+      "cartHeadingText": "Your cart"
+    },
+    "outOfStockCheck": {
+      "disabled": true,
+      "buttonText": "Sold out"
+    },
+    "pageChecks": {
+      "desktop": {
+        "home": {
+          "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "All-Mountain Snowboards & Cold-Snow Ski Wax"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 0,
+          "violations": []
+        },
+        "catalog": {
+          "title": "Products \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nProducts"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "collectionHydrogen": {
+          "title": "Hydrogen Series Snowboards (Liquid & Oxygen) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nHydrogen Series Snowboards (Liquid & Oxygen) | PeakDrift"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "productComplete": {
+          "title": "The Complete Snowboard (5 Editions, 159cm) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Complete Snowboard"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "productOos": {
+          "title": "The Out of Stock Snowboard (Sold Out) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Out of Stock Snowboard"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "contact": {
+          "title": "Contact PeakDrift Alpine Co. | Support & Sizing Help \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Contact"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "buyingGuide": {
+          "title": "Snowboard Sizing & Ski Wax Buying Guide | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Alpine Buying Guide & FAQ"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "about": {
+          "title": "About PeakDrift Alpine Co. | PeakDrift Demo \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "About PeakDrift Alpine Co."
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        }
+      },
+      "mobile": {
+        "home": {
+          "title": "PeakDrift Alpine Co. \u2013 All-Mountain Snowboards & Ski Wax (Demo) \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "All-Mountain Snowboards & Cold-Snow Ski Wax"
+          ],
+          "hasVisualBreadcrumbs": false,
+          "violationCount": 0,
+          "violations": []
+        },
+        "catalog": {
+          "title": "Products \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nProducts"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "collectionHydrogen": {
+          "title": "Hydrogen Series Snowboards (Liquid & Oxygen) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Collection:\nHydrogen Series Snowboards (Liquid & Oxygen) | PeakDrift"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "productComplete": {
+          "title": "The Complete Snowboard (5 Editions, 159cm) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Complete Snowboard"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "productOos": {
+          "title": "The Out of Stock Snowboard (Sold Out) | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "The Out of Stock Snowboard"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "contact": {
+          "title": "Contact PeakDrift Alpine Co. | Support & Sizing Help \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Contact"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "buyingGuide": {
+          "title": "Snowboard Sizing & Ski Wax Buying Guide | PeakDrift \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "Alpine Buying Guide & FAQ"
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        },
+        "about": {
+          "title": "About PeakDrift Alpine Co. | PeakDrift Demo \u2013 Quadvexa Demo Store",
+          "overflowPx": 0,
+          "brokenImagesCount": 0,
+          "h1Count": 1,
+          "h1Texts": [
+            "About PeakDrift Alpine Co."
+          ],
+          "hasVisualBreadcrumbs": true,
+          "violationCount": 0,
+          "violations": []
+        }
+      }
+    },
+    "externalNetworkHosts": [
+      "cdn.shopify.com",
+      "quadvexa-demo-store.myshopify.com",
+      "otlp-http-production.shopifysvc.com",
+      "monorail-edge.shopifysvc.com",
+      "error-analytics-sessions-production.shopifysvc.com"
+    ]
+  },
+  "lighthouse": {
+    "home": {
+      "mobile": {
+        "runs": [
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 66,
+              "accessibility": 100,
+              "bestPractices": 75,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 3081,
+              "lcpMs": 5025,
+              "cls": 0,
+              "tbtMs": 299,
+              "speedIndexMs": 5398,
+              "ttfbMs": 1148
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 74,
+              "accessibility": 100,
+              "bestPractices": 75,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 2795,
+              "lcpMs": 4309,
+              "cls": 0,
+              "tbtMs": 230,
+              "speedIndexMs": 4407,
+              "ttfbMs": 1129
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 76,
+              "accessibility": 100,
+              "bestPractices": 75,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 2786,
+              "lcpMs": 4286,
+              "cls": 0,
+              "tbtMs": 187,
+              "speedIndexMs": 4519,
+              "ttfbMs": 1131
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 74,
+          "accessibility": 100,
+          "bestPractices": 75,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 2795,
+          "lcpMs": 4309,
+          "cls": 0,
+          "tbtMs": 230,
+          "speedIndexMs": 4519,
+          "ttfbMs": 1131
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 95,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 720,
+              "lcpMs": 1209,
+              "cls": 0.0007,
+              "tbtMs": 26,
+              "speedIndexMs": 1615,
+              "ttfbMs": 1185
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 94,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 810,
+              "lcpMs": 1298,
+              "cls": 0,
+              "tbtMs": 0,
+              "speedIndexMs": 1565,
+              "ttfbMs": 1130
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/",
+            "scores": {
+              "performance": 94,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 813,
+              "lcpMs": 1255,
+              "cls": 0,
+              "tbtMs": 25,
+              "speedIndexMs": 1632,
+              "ttfbMs": 1201
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 94,
+          "accessibility": 100,
+          "bestPractices": 74,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 810,
+          "lcpMs": 1255,
+          "cls": 0,
+          "tbtMs": 25,
+          "speedIndexMs": 1615,
+          "ttfbMs": 1185
+        }
+      }
+    },
+    "product": {
+      "mobile": {
+        "runs": [
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 59,
+              "accessibility": 100,
+              "bestPractices": 75,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5017,
+              "lcpMs": 8317,
+              "cls": 0,
+              "tbtMs": 181,
+              "speedIndexMs": 5678,
+              "ttfbMs": 1163
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 53,
+              "accessibility": 100,
+              "bestPractices": 93,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5020,
+              "lcpMs": 8320,
+              "cls": 0,
+              "tbtMs": 378,
+              "speedIndexMs": 5390,
+              "ttfbMs": 1142
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "mobile",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 50,
+              "accessibility": 100,
+              "bestPractices": 75,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 5277,
+              "lcpMs": 8202,
+              "cls": 0,
+              "tbtMs": 442,
+              "speedIndexMs": 5829,
+              "ttfbMs": 1154
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 53,
+          "accessibility": 100,
+          "bestPractices": 75,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 5020,
+          "lcpMs": 8317,
+          "cls": 0,
+          "tbtMs": 378,
+          "speedIndexMs": 5678,
+          "ttfbMs": 1154
+        }
+      },
+      "desktop": {
+        "runs": [
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 86,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 1117,
+              "lcpMs": 2037,
+              "cls": 0.0255,
+              "tbtMs": 25,
+              "speedIndexMs": 1634,
+              "ttfbMs": 1123
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 86,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 687,
+              "lcpMs": 2151,
+              "cls": 0.0257,
+              "tbtMs": 15,
+              "speedIndexMs": 1807,
+              "ttfbMs": 2007
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          },
+          {
+            "preset": "desktop",
+            "url": "http://127.0.0.1:9292/products/the-complete-snowboard",
+            "scores": {
+              "performance": 84,
+              "accessibility": 100,
+              "bestPractices": 74,
+              "seo": 100
+            },
+            "metrics": {
+              "fcpMs": 1135,
+              "lcpMs": 2175,
+              "cls": 0.0004,
+              "tbtMs": 26,
+              "speedIndexMs": 1770,
+              "ttfbMs": 1131
+            },
+            "runWarnings": [
+              "The page loaded too slowly to finish within the time limit. Results may be incomplete."
+            ],
+            "robotsTxtAuditScore": 1,
+            "stderrSnippet": ""
+          }
+        ],
+        "medianScores": {
+          "performance": 86,
+          "accessibility": 100,
+          "bestPractices": 74,
+          "seo": 100
+        },
+        "medianMetrics": {
+          "fcpMs": 1117,
+          "lcpMs": 2151,
+          "cls": 0.0255,
+          "tbtMs": 25,
+          "speedIndexMs": 1770,
+          "ttfbMs": 1131
+        }
+      }
+    }
+  }
+}

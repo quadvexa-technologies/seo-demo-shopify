@@ -1,0 +1,78 @@
+.qv-breadcrumbs {
+  padding-top: 1.2rem;
+  padding-bottom: 0.6rem;
+}
+
+.qv-breadcrumbs__list {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.6rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 1.35rem;
+  color: rgba(var(--color-foreground), 0.85);
+}
+
+.qv-breadcrumbs__item + .qv-breadcrumbs__item::before {
+  content: '/';
+  margin-right: 0.6rem;
+  color: rgba(var(--color-foreground), 0.55);
+}
+
+.qv-breadcrumbs__link {
+  color: rgb(var(--color-foreground));
+  text-decoration: underline;
+  text-underline-offset: 0.25rem;
+}
+
+.qv-specs-card {
+  border: 1px solid rgba(var(--color-foreground), 0.14);
+  border-radius: 6px;
+  padding: 1.4rem 1.6rem;
+  margin-top: 1.6rem;
+  margin-bottom: 1.2rem;
+  background-color: rgba(var(--color-foreground), 0.02);
+}
+
+.qv-specs-card__title {
+  margin: 0 0 0.8rem 0;
+}
+
+.qv-specs-list {
+  margin: 0;
+}
+
+.qv-specs-list__row {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.2rem;
+  padding: 0.45rem 0;
+  border-top: 1px solid rgba(var(--color-foreground), 0.08);
+  font-size: 1.4rem;
+}
+
+.qv-specs-list__row dt {
+  font-weight: 600;
+}
+
+.qv-specs-list__row dd {
+  margin: 0;
+}
+
+.qv-contact-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.9rem;
+  margin: 1.2rem 0 1.6rem 0;
+  font-size: 1.35rem;
+  line-height: 1.45;
+}
+
+.qv-contact-consent input[type='checkbox'] {
+  margin-top: 0.25rem;
+  min-width: 1.8rem;
+  min-height: 1.8rem;
+  accent-color: rgb(var(--color-button));
+}

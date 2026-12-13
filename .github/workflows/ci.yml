@@ -1,0 +1,26 @@
+name: Verify Shopify Dawn Theme Structure, CSVs, License & Hygiene
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Verify Shopify license boundary, CSVs, JSONs & Markdown links
+        run: python scripts/verify_clean_repo.py
+      - name: Syntax check Playwright & rollback audit scripts
+        run: |
+          node --check scripts/audit-shopify-suite.mjs
+          node --check scripts/checkout-and-rollback-drill.mjs
+          node --check scripts/run-rollback-drill.mjs
